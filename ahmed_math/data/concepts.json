@@ -1,0 +1,200 @@
+[
+  {
+    "concept_id": "A1",
+    "course": "Pre-Arithmetic",
+    "skill": "Number Sense",
+    "grade_level": 1,
+    "concept_level": 1,
+    "prerequisite_ids": [],
+    "description": "Intuitive understanding of number magnitude estimation and place value."
+  },
+  {
+    "concept_id": "A2",
+    "course": "Arithmetic",
+    "skill": "Basic Operations (Whole Numbers)",
+    "grade_level": 2,
+    "concept_level": 2,
+    "prerequisite_ids": ["A1"],
+    "description": "Fluency in Addition Subtraction Multiplication and Division."
+  },
+  {
+    "concept_id": "A3",
+    "course": "Pre-Algebra",
+    "skill": "Integers & Operations",
+    "grade_level": 6,
+    "concept_level": 3,
+    "prerequisite_ids": ["A2"],
+    "description": "Understanding and performing operations with positive and negative numbers."
+  },
+  {
+    "concept_id": "A4",
+    "course": "Pre-Algebra",
+    "skill": "Rational Numbers (Fractions/Decimals)",
+    "grade_level": 7,
+    "concept_level": 4,
+    "prerequisite_ids": ["A3"],
+    "description": "Understanding fractions and decimals and performing all four operations with them."
+  },
+  {
+    "concept_id": "A5",
+    "course": "Pre-Algebra",
+    "skill": "Order of Operations (PEMDAS/BODMAS)",
+    "grade_level": 6,
+    "concept_level": 5,
+    "prerequisite_ids": ["A2"],
+    "description": "The fixed rule for evaluating expressions to ensure a single correct answer."
+  },
+  {
+    "concept_id": "A6.1",
+    "course": "Pre-Algebra",
+    "skill": "Definition of Exponent",
+    "grade_level": 7,
+    "concept_level": 6,
+    "prerequisite_ids": ["A2"],
+    "description": "Understanding b^n as repeated multiplication (e.g. 2^3 = 2 Ã— 2 Ã— 2)."
+  },
+  {
+    "concept_id": "A6.2",
+    "course": "Pre-Algebra",
+    "skill": "Laws of Exponents (Product/Quotient/Power)",
+    "grade_level": 7,
+    "concept_level": 7,
+    "prerequisite_ids": ["A6.1"],
+    "description": "Rules for simplifying terms like x^a Â· x^b or (x^a)^b."
+  },
+  {
+    "concept_id": "A6.3",
+    "course": "Pre-Algebra",
+    "skill": "Zero and Negative Exponents",
+    "grade_level": 8,
+    "concept_level": 8,
+    "prerequisite_ids": ["A6.2", "A4"],
+    "description": "Understanding b^0 = 1 and b^(-n) = 1/b^n. Essential for rational expressions."
+  },
+  {
+    "concept_id": "A6.4",
+    "course": "Pre-Algebra",
+    "skill": "Rational Exponents (Radicals)",
+    "grade_level": 8,
+    "concept_level": 9,
+    "prerequisite_ids": ["A6.3", "A4"],
+    "description": "Understanding b^(m/n) as nth root of b^m and converting between forms."
+  },
+  {
+    "concept_id": "A7",
+    "course": "Pre-Algebra",
+    "skill": "Properties of Real Numbers",
+    "grade_level": 7,
+    "concept_level": 10,
+    "prerequisite_ids": ["A4", "A5"],
+    "description": "Commutative Associative and Distributive Properties fundamental for algebraic manipulation."
+  },
+  {
+    "concept_id": "B1",
+    "course": "Algebra I",
+    "skill": "Variables & Algebraic Expressions",
+    "grade_level": 8,
+    "concept_level": 11,
+    "prerequisite_ids": ["A7", "A6.3"],
+    "description": "Using letters to represent unknowns; identifying terms and coefficients."
+  },
+  {
+    "concept_id": "B2",
+    "course": "Algebra I",
+    "skill": "Evaluating Expressions",
+    "grade_level": 8,
+    "concept_level": 12,
+    "prerequisite_ids": ["B1", "A5", "A4"],
+    "description": "Substituting numerical values into expressions and simplifying them."
+  },
+  {
+    "concept_id": "B3",
+    "course": "Algebra I",
+    "skill": "Solving 1-Step Linear Equations",
+    "grade_level": 8,
+    "concept_level": 13,
+    "prerequisite_ids": ["B2", "A3"],
+    "description": "Isolating the variable using inverse operations (addition/subtraction multiplication/division)."
+  },
+  {
+    "concept_id": "B4",
+    "course": "Algebra I",
+    "skill": "Solving Multi-Step Linear Equations",
+    "grade_level": 8,
+    "concept_level": 14,
+    "prerequisite_ids": ["B3", "A7"],
+    "description": "Solving equations involving distribution combining like terms and variables on both sides."
+  },
+  {
+    "concept_id": "B5",
+    "course": "Algebra I",
+    "skill": "Linear Functions & Graphing",
+    "grade_level": 9,
+    "concept_level": 15,
+    "prerequisite_ids": ["B2"],
+    "description": "Understanding the coordinate plane slope (m) and y-intercept (b); plotting y=mx+b."
+  },
+  {
+    "concept_id": "B6",
+    "course": "Algebra I",
+    "skill": "Systems of Linear Equations",
+    "grade_level": 9,
+    "concept_level": 16,
+    "prerequisite_ids": ["B4", "B5"],
+    "description": "Solving two or more linear equations simultaneously."
+  },
+  {
+    "concept_id": "B7",
+    "course": "Algebra I",
+    "skill": "Monomial & Polynomial Operations",
+    "grade_level": 9,
+    "concept_level": 17,
+    "prerequisite_ids": ["A6.2", "B1"],
+    "description": "Adding subtracting and multiplying expressions with variables and exponents."
+  },
+  {
+    "concept_id": "B8",
+    "course": "Algebra I",
+    "skill": "Factoring Simple Polynomials",
+    "grade_level": 9,
+    "concept_level": 18,
+    "prerequisite_ids": ["B7", "A7"],
+    "description": "Breaking down polynomials (GCF difference of squares)."
+  },
+  {
+    "concept_id": "C1",
+    "course": "Algebra II",
+    "skill": "Quadratic Equations",
+    "grade_level": 10,
+    "concept_level": 19,
+    "prerequisite_ids": ["B8", "A6.4"],
+    "description": "Solving equations where the highest power is two (factoring quadratic formula)."
+  },
+  {
+    "concept_id": "C2",
+    "course": "Algebra II",
+    "skill": "Logarithms (Definition)",
+    "grade_level": 10,
+    "concept_level": 20,
+    "prerequisite_ids": ["A6.3", "B4"],
+    "description": "Understanding log_b(x)=y as equivalent to b^y=x. Requires manipulating and solving equations."
+  },
+  {
+    "concept_id": "C3",
+    "course": "Algebra II",
+    "skill": "Laws of Logarithms",
+    "grade_level": 10,
+    "concept_level": 21,
+    "prerequisite_ids": ["C2", "A7"],
+    "description": "Rules for expanding and condensing logs (product quotient power rules)."
+  },
+  {
+    "concept_id": "C4",
+    "course": "Algebra II",
+    "skill": "Solving Exponential/Logarithmic Equations",
+    "grade_level": 10,
+    "concept_level": 22,
+    "prerequisite_ids": ["C3", "B4"],
+    "description": "Applying log laws and inverse operations to solve complex equations."
+  }
+]

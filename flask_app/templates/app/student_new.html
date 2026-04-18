@@ -1,0 +1,65 @@
+{% extends 'base.html' %}
+{% block title %}{% if is_onboarding %}Welcome{% else %}Add student{% endif %} · {{ APP_NAME }}{% endblock %}
+
+{% block content %}
+<section class="container container-narrow" style="padding: var(--space-10) var(--space-5);">
+  <div class="card card--padded-lg anim-fade-in-scale">
+    {% if is_onboarding %}
+      <h1 style="margin-top:0;">One more step</h1>
+      <p style="color:var(--text-secondary); margin-bottom:var(--space-6);">
+        Add your first student so we can build a learning path just for them.
+      </p>
+    {% else %}
+      <h1 style="margin-top:0;">Add a student</h1>
+      <p style="color:var(--text-secondary); margin-bottom:var(--space-6);">
+        Each student gets their own progress, interests, and practice pool.
+      </p>
+    {% endif %}
+
+    <form method="post" action="{{ url_for('students.create') }}" class="stack">
+      <div class="form-field">
+        <label for="display_name">Student name</label>
+        <input id="display_name" class="input" name="display_name" required maxlength="40">
+      </div>
+
+      <div class="form-field">
+        <label for="grade_level">Grade level</label>
+        <select id="grade_level" class="select" name="grade_level">
+          {% for g in range(1, 13) %}
+            <option value="{{ g }}" {% if g == 6 %}selected{% endif %}>Grade {{ g }}</option>
+          {% endfor %}
+        </select>
+      </div>
+
+      <div class="form-field">
+        <label>Avatar color</label>
+        <div class="row" style="gap:var(--space-2); flex-wrap:wrap;">
+          {% for c in avatar_colors %}
+            <label style="cursor:pointer;">
+              <input type="radio" name="avatar_color" value="{{ c }}" {% if loop.first %}checked{% endif %} style="display:none;" onchange="document.querySelectorAll('.avatar-pick').forEach(el=>el.style.outline='');this.parentElement.querySelector('.avatar-pick').style.outline='3px solid var(--brand)';">
+              <span class="avatar avatar--{{ c }} avatar-pick" style="{% if loop.first %}outline:3px solid var(--brand); outline-offset:2px;{% endif %} outline-offset:2px;">&nbsp;</span>
+            </label>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label>What are they into? <span style="color:var(--text-muted); font-weight:normal;">(questions adapt to these)</span></label>
+        <div class="row" style="gap:var(--space-2); flex-wrap:wrap;">
+          {% for tag in interest_tags %}
+            <label class="chip" style="cursor:pointer;"
+                   onclick="this.classList.toggle('chip--selected'); const cb=this.querySelector('input'); cb.checked=!cb.checked;">
+              <input type="checkbox" name="interests" value="{{ tag }}" style="display:none;">
+              {{ tag|replace('_', ' ') }}
+            </label>
+          {% endfor %}
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn--primary btn--lg btn--block">
+        {% if is_onboarding %}Start learning{% else %}Add student{% endif %}
+      </button>
+    </form>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+{% block title %}Progress · {{ student.display_name }}{% endblock %}
+
+{% block content %}
+<section class="container" style="padding: var(--space-8) var(--space-5);">
+  <div class="row row-between" style="margin-bottom: var(--space-6);">
+    <div class="row">
+      <div class="avatar avatar--{{ student.avatar_color }}">{{ student.display_name[:1]|upper }}</div>
+      <div>
+        <h1 style="margin:0;">{{ student.display_name }}'s progress</h1>
+        <p style="color:var(--text-muted); margin:0;">Grade {{ student.grade_level }}</p>
+      </div>
+    </div>
+    <a href="{{ url_for('practice.session_view', student_id=student.id) }}" class="btn btn--primary">Keep practicing</a>
+  </div>
+
+  <div class="grid grid-3 stagger" style="margin-bottom: var(--space-8);">
+    <div class="card"><div style="font-family:var(--font-display); font-size:2.2rem; font-weight:800;">{{ summary.total_attempts }}</div><div style="color:var(--text-muted);">Questions answered</div></div>
+    <div class="card"><div style="font-family:var(--font-display); font-size:2.2rem; font-weight:800;">{{ "%.0f"|format(summary.accuracy * 100) }}%</div><div style="color:var(--text-muted);">Overall accuracy</div></div>
+    <div class="card"><div style="font-family:var(--font-display); font-size:2.2rem; font-weight:800;">{{ summary.concepts_mastered }}</div><div style="color:var(--text-muted);">Concepts mastered</div></div>
+  </div>
+
+  <h2 style="margin-bottom: var(--space-4);">Concept breakdown</h2>
+  <div class="stack-sm">
+    {% for m in summary.masteries|sort(attribute='concept_id') %}
+      <div class="card" style="padding: var(--space-4);">
+        <div class="row row-between" style="margin-bottom: var(--space-2);">
+          <div>
+            <div style="font-weight:600;">{{ m.skill or m.concept_id }}</div>
+            <div style="color:var(--text-muted); font-size:0.85rem;">{{ m.course or '' }} · {{ m.correct_count }}/{{ m.attempts_count }} correct</div>
+          </div>
+          <span class="status-pill status-pill--{{ m.status_label }}">{{ m.status_label|replace('_', ' ') }}</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-bar__fill" style="width: {{ (m.mastery_score * 100)|round|int }}%;"></div>
+        </div>
+      </div>
+    {% else %}
+      <div class="card" style="text-align:center; color:var(--text-muted);">
+        No practice yet. <a href="{{ url_for('practice.session_view', student_id=student.id) }}">Start a session →</a>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

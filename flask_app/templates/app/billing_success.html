@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block title %}Payment successful · {{ APP_NAME }}{% endblock %}
+
+{% block content %}
+<section class="container container-narrow" style="padding: var(--space-10) var(--space-5);">
+  <div class="card card--padded-lg anim-fade-in-scale" style="text-align:center;">
+    <div class="avatar avatar--teal anim-pop" style="width:72px; height:72px; margin: 0 auto var(--space-4); font-size:2rem;">✓</div>
+    <h1 style="margin-top:0;">You're in!</h1>
+    <p style="color:var(--text-secondary); margin-bottom:var(--space-6);">
+      Your subscription is being activated. It may take a few seconds for your plan to update —
+      Stripe sends us a webhook the moment payment clears.
+    </p>
+    <a href="{{ url_for('dashboard.home') }}" class="btn btn--primary btn--lg">Go to dashboard</a>
+  </div>
+</section>
+{% endblock %}

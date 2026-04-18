@@ -1,0 +1,1073 @@
+[
+  {
+    "question_id": "q_A1_001",
+    "concept_id": "A1",
+    "difficulty": 1,
+    "foundational_tags": ["A1"],
+    "interest_tags": ["animals"],
+    "question_text": "Which number is bigger: 5 or 8?",
+    "choices": [
+      {"choice_id": "a", "text": "5"},
+      {"choice_id": "b", "text": "8"},
+      {"choice_id": "c", "text": "They are the same"},
+      {"choice_id": "d", "text": "Cannot tell"}
+    ],
+    "correct_answer": "b",
+    "hint": "Think about counting from 1 to 10. Which number comes later?",
+    "explanation": "**Step 1**: Count from 1 to 10.\n\n1, 2, 3, 4, 5, 6, 7, 8, 9, 10\n\n**Step 2**: Find both numbers.\n\n5 comes before 8 when counting.\n\n**Answer**: **8 is bigger** than 5."
+  },
+  {
+    "question_id": "q_A1_002",
+    "concept_id": "A1",
+    "difficulty": 1,
+    "foundational_tags": ["A1"],
+    "interest_tags": ["food"],
+    "question_text": "Emma has 3 apples. Lucas has 7 apples. Who has more apples?",
+    "choices": [
+      {"choice_id": "a", "text": "Emma"},
+      {"choice_id": "b", "text": "Lucas"},
+      {"choice_id": "c", "text": "They have the same"},
+      {"choice_id": "d", "text": "Cannot tell"}
+    ],
+    "correct_answer": "b",
+    "hint": "Compare the numbers 3 and 7. Which is larger?",
+    "explanation": "**Step 1**: Identify how many each person has.\n- Emma: 3 apples\n- Lucas: 7 apples\n\n**Step 2**: Compare the numbers.\n7 is greater than 3.\n\n**Answer**: **Lucas has more apples**."
+  },
+  {
+    "question_id": "q_A1_003",
+    "concept_id": "A1",
+    "difficulty": 2,
+    "foundational_tags": ["A1"],
+    "interest_tags": ["nature"],
+    "question_text": "A tree has about 100 leaves. Which is the best estimate: 50, 100, or 200 leaves?",
+    "choices": [
+      {"choice_id": "a", "text": "50"},
+      {"choice_id": "b", "text": "100"},
+      {"choice_id": "c", "text": "200"},
+      {"choice_id": "d", "text": "500"}
+    ],
+    "correct_answer": "b",
+    "hint": "The question says 'about 100' - which choice is closest?",
+    "explanation": "**Step 1**: Look at the key word 'about 100'.\n\n**Step 2**: Find the estimate closest to 100.\n- 50 is too low\n- 100 is exactly right\n- 200 is too high\n\n**Answer**: The best estimate is **100 leaves**."
+  },
+  {
+    "question_id": "q_A1_004",
+    "concept_id": "A1",
+    "difficulty": 2,
+    "foundational_tags": ["A1"],
+    "interest_tags": ["sports"],
+    "question_text": "In the number 246, which digit is in the tens place?",
+    "choices": [
+      {"choice_id": "a", "text": "2"},
+      {"choice_id": "b", "text": "4"},
+      {"choice_id": "c", "text": "6"},
+      {"choice_id": "d", "text": "0"}
+    ],
+    "correct_answer": "b",
+    "hint": "The places from right to left are: ones, tens, hundreds.",
+    "explanation": "**Step 1**: Identify the place values in 246.\n\n```\n Hundreds | Tens | Ones\n    2     |  4   |  6\n```\n\n**Step 2**: Find the tens place.\nThe middle digit is in the tens place.\n\n**Answer**: **4** is in the tens place."
+  },
+  {
+    "question_id": "q_A1_005",
+    "concept_id": "A1",
+    "difficulty": 2,
+    "foundational_tags": ["A1"],
+    "interest_tags": ["money"],
+    "question_text": "Round 47 to the nearest ten.",
+    "choices": [
+      {"choice_id": "a", "text": "40"},
+      {"choice_id": "b", "text": "45"},
+      {"choice_id": "c", "text": "50"},
+      {"choice_id": "d", "text": "47"}
+    ],
+    "correct_answer": "c",
+    "hint": "Is 47 closer to 40 or 50?",
+    "explanation": "**Step 1**: Find the tens that 47 is between.\n40 < 47 < 50\n\n**Step 2**: Decide which is closer.\n- Distance to 40: 47 - 40 = 7\n- Distance to 50: 50 - 47 = 3\n\n**Step 3**: Choose the closer one.\n47 is closer to 50.\n\n**Answer**: 47 rounds to **50**."
+  },
+  {
+    "question_id": "q_A1_006",
+    "concept_id": "A1",
+    "difficulty": 3,
+    "foundational_tags": ["A1"],
+    "interest_tags": ["technology"],
+    "question_text": "Which number is NOT between 200 and 300?",
+    "choices": [
+      {"choice_id": "a", "text": "215"},
+      {"choice_id": "b", "text": "287"},
+      {"choice_id": "c", "text": "305"},
+      {"choice_id": "d", "text": "250"}
+    ],
+    "correct_answer": "c",
+    "hint": "Check if each number is greater than 200 AND less than 300.",
+    "explanation": "**Step 1**: Check each option.\n- 215: Yes, 200 < 215 < 300 âœ“\n- 287: Yes, 200 < 287 < 300 âœ“\n- 305: No, 305 > 300 âœ—\n- 250: Yes, 200 < 250 < 300 âœ“\n\n**Answer**: **305** is NOT between 200 and 300."
+  },
+  {
+    "question_id": "q_A1_007",
+    "concept_id": "A1",
+    "difficulty": 3,
+    "foundational_tags": ["A1"],
+    "interest_tags": ["animals", "nature"],
+    "question_text": "Estimate the sum: 48 + 52. Use rounding to tens.",
+    "choices": [
+      {"choice_id": "a", "text": "90"},
+      {"choice_id": "b", "text": "100"},
+      {"choice_id": "c", "text": "110"},
+      {"choice_id": "d", "text": "120"}
+    ],
+    "correct_answer": "b",
+    "hint": "Round 48 and 52 to the nearest ten first, then add.",
+    "explanation": "**Step 1**: Round each number to the nearest ten.\n- 48 rounds to 50\n- 52 rounds to 50\n\n**Step 2**: Add the rounded numbers.\n50 + 50 = 100\n\n**Answer**: The estimated sum is **100**."
+  },
+  {
+    "question_id": "q_A2_001",
+    "concept_id": "A2",
+    "difficulty": 1,
+    "foundational_tags": ["A2"],
+    "interest_tags": ["sports"],
+    "question_text": "Maria scored 12 points in the first half and 15 points in the second half. How many total points did she score?",
+    "choices": [
+      {"choice_id": "a", "text": "25"},
+      {"choice_id": "b", "text": "27"},
+      {"choice_id": "c", "text": "30"},
+      {"choice_id": "d", "text": "23"}
+    ],
+    "correct_answer": "b",
+    "hint": "Try adding the points from each half together.",
+    "explanation": "**Step 1**: Identify the points from each half.\n- First half: 12 points\n- Second half: 15 points\n\n**Step 2**: Add them together.\n12 + 15 = 27\n\n**Answer**: Maria scored **27 points** total."
+  },
+  {
+    "question_id": "q_A2_002",
+    "concept_id": "A2",
+    "difficulty": 1,
+    "foundational_tags": ["A2"],
+    "interest_tags": ["money"],
+    "question_text": "James had $45. He spent $18 on a video game. How much money does he have left?",
+    "choices": [
+      {"choice_id": "a", "text": "$27"},
+      {"choice_id": "b", "text": "$23"},
+      {"choice_id": "c", "text": "$63"},
+      {"choice_id": "d", "text": "$37"}
+    ],
+    "correct_answer": "a",
+    "hint": "When you spend money, you subtract.",
+    "explanation": "**Step 1**: Start with the amount James had.\nStarting amount: $45\n\n**Step 2**: Subtract what he spent.\n$45 - $18 = $27\n\n**Answer**: James has **$27** left."
+  },
+  {
+    "question_id": "q_A2_003",
+    "concept_id": "A2",
+    "difficulty": 2,
+    "foundational_tags": ["A2"],
+    "interest_tags": ["food"],
+    "question_text": "A bakery makes 8 boxes of cookies. Each box has 6 cookies. How many cookies total?",
+    "choices": [
+      {"choice_id": "a", "text": "14"},
+      {"choice_id": "b", "text": "42"},
+      {"choice_id": "c", "text": "48"},
+      {"choice_id": "d", "text": "56"}
+    ],
+    "correct_answer": "c",
+    "hint": "Use multiplication: boxes Ã— cookies per box.",
+    "explanation": "**Step 1**: Identify what we know.\n- Number of boxes: 8\n- Cookies per box: 6\n\n**Step 2**: Multiply to find the total.\n8 Ã— 6 = 48\n\n**Answer**: The bakery made **48 cookies** total."
+  },
+  {
+    "question_id": "q_A2_004",
+    "concept_id": "A2",
+    "difficulty": 2,
+    "foundational_tags": ["A2"],
+    "interest_tags": ["animals"],
+    "question_text": "24 birds sit equally on 4 trees. How many birds are on each tree?",
+    "choices": [
+      {"choice_id": "a", "text": "4"},
+      {"choice_id": "b", "text": "6"},
+      {"choice_id": "c", "text": "8"},
+      {"choice_id": "d", "text": "20"}
+    ],
+    "correct_answer": "b",
+    "hint": "Use division: total birds Ã· number of trees.",
+    "explanation": "**Step 1**: Set up the division problem.\n- Total birds: 24\n- Number of trees: 4\n\n**Step 2**: Divide to find birds per tree.\n24 Ã· 4 = 6\n\n**Answer**: There are **6 birds** on each tree."
+  },
+  {
+    "question_id": "q_A2_005",
+    "concept_id": "A2",
+    "difficulty": 2,
+    "foundational_tags": ["A2"],
+    "interest_tags": ["sports"],
+    "question_text": "Calculate: 234 + 567",
+    "choices": [
+      {"choice_id": "a", "text": "791"},
+      {"choice_id": "b", "text": "801"},
+      {"choice_id": "c", "text": "811"},
+      {"choice_id": "d", "text": "701"}
+    ],
+    "correct_answer": "b",
+    "hint": "Line up the numbers by place value and add column by column.",
+    "explanation": "**Step 1**: Line up by place value.\n```\n  234\n+ 567\n-----\n```\n\n**Step 2**: Add each column from right to left.\n- Ones: 4 + 7 = 11 (write 1, carry 1)\n- Tens: 3 + 6 + 1 = 10 (write 0, carry 1)\n- Hundreds: 2 + 5 + 1 = 8\n\n**Answer**: 234 + 567 = **801**"
+  },
+  {
+    "question_id": "q_A2_006",
+    "concept_id": "A2",
+    "difficulty": 3,
+    "foundational_tags": ["A2"],
+    "interest_tags": ["money"],
+    "question_text": "Calculate: 503 - 248",
+    "choices": [
+      {"choice_id": "a", "text": "245"},
+      {"choice_id": "b", "text": "255"},
+      {"choice_id": "c", "text": "265"},
+      {"choice_id": "d", "text": "355"}
+    ],
+    "correct_answer": "b",
+    "hint": "You may need to borrow when subtracting.",
+    "explanation": "**Step 1**: Line up the numbers.\n```\n  503\n- 248\n-----\n```\n\n**Step 2**: Subtract column by column with borrowing.\n- Ones: Can't do 3 - 8, borrow: 13 - 8 = 5\n- Tens: After borrowing, 0 becomes 9, then borrow again: 9 - 4 = 5\n- Hundreds: After borrowing, 5 becomes 4: 4 - 2 = 2\n\n**Answer**: 503 - 248 = **255**"
+  },
+  {
+    "question_id": "q_A2_007",
+    "concept_id": "A2",
+    "difficulty": 3,
+    "foundational_tags": ["A2"],
+    "interest_tags": ["technology"],
+    "question_text": "Calculate: 23 Ã— 15",
+    "choices": [
+      {"choice_id": "a", "text": "315"},
+      {"choice_id": "b", "text": "345"},
+      {"choice_id": "c", "text": "365"},
+      {"choice_id": "d", "text": "305"}
+    ],
+    "correct_answer": "b",
+    "hint": "Break it down: (23 Ã— 10) + (23 Ã— 5)",
+    "explanation": "**Step 1**: Use the distributive property.\n23 Ã— 15 = 23 Ã— (10 + 5)\n\n**Step 2**: Calculate each part.\n- 23 Ã— 10 = 230\n- 23 Ã— 5 = 115\n\n**Step 3**: Add the results.\n230 + 115 = 345\n\n**Answer**: 23 Ã— 15 = **345**"
+  },
+  {
+    "question_id": "q_A3_001",
+    "concept_id": "A3",
+    "difficulty": 2,
+    "foundational_tags": ["A3", "A2"],
+    "interest_tags": ["nature"],
+    "question_text": "The temperature was 5Â°F at noon. It dropped 12 degrees by evening. What was the evening temperature?",
+    "choices": [
+      {"choice_id": "a", "text": "17Â°F"},
+      {"choice_id": "b", "text": "-7Â°F"},
+      {"choice_id": "c", "text": "7Â°F"},
+      {"choice_id": "d", "text": "-17Â°F"}
+    ],
+    "correct_answer": "b",
+    "hint": "When temperature drops, subtract. Watch out for negative numbers!",
+    "explanation": "**Step 1**: Start with noon temperature.\nNoon: 5Â°F\n\n**Step 2**: Subtract the drop.\n5 - 12 = -7\n\n**Step 3**: Interpret the result.\nNegative means below zero (very cold!).\n\n**Answer**: The evening temperature was **-7Â°F**."
+  },
+  {
+    "question_id": "q_A3_002",
+    "concept_id": "A3",
+    "difficulty": 2,
+    "foundational_tags": ["A3"],
+    "interest_tags": ["money"],
+    "question_text": "Calculate: -8 + 15",
+    "choices": [
+      {"choice_id": "a", "text": "-7"},
+      {"choice_id": "b", "text": "7"},
+      {"choice_id": "c", "text": "-23"},
+      {"choice_id": "d", "text": "23"}
+    ],
+    "correct_answer": "b",
+    "hint": "Think of it as: starting at -8, move 15 steps forward on a number line.",
+    "explanation": "**Step 1**: Visualize on a number line.\nStart at -8, move 15 spaces to the right.\n\n**Step 2**: Calculate.\n-8 + 15 = 7\n\n**Answer**: **7**"
+  },
+  {
+    "question_id": "q_A3_003",
+    "concept_id": "A3",
+    "difficulty": 2,
+    "foundational_tags": ["A3"],
+    "interest_tags": ["sports"],
+    "question_text": "Calculate: 12 - (-5)",
+    "choices": [
+      {"choice_id": "a", "text": "7"},
+      {"choice_id": "b", "text": "17"},
+      {"choice_id": "c", "text": "-7"},
+      {"choice_id": "d", "text": "-17"}
+    ],
+    "correct_answer": "b",
+    "hint": "Subtracting a negative is the same as adding a positive!",
+    "explanation": "**Step 1**: Apply the rule: subtracting a negative = adding a positive.\n12 - (-5) = 12 + 5\n\n**Step 2**: Calculate.\n12 + 5 = 17\n\n**Answer**: **17**"
+  },
+  {
+    "question_id": "q_A3_004",
+    "concept_id": "A3",
+    "difficulty": 3,
+    "foundational_tags": ["A3"],
+    "interest_tags": ["money"],
+    "question_text": "Calculate: (-6) Ã— 4",
+    "choices": [
+      {"choice_id": "a", "text": "24"},
+      {"choice_id": "b", "text": "-24"},
+      {"choice_id": "c", "text": "10"},
+      {"choice_id": "d", "text": "-10"}
+    ],
+    "correct_answer": "b",
+    "hint": "Negative times positive = negative.",
+    "explanation": "**Step 1**: Remember the sign rule.\nNegative Ã— Positive = Negative\n\n**Step 2**: Multiply the absolute values.\n6 Ã— 4 = 24\n\n**Step 3**: Apply the negative sign.\n(-6) Ã— 4 = -24\n\n**Answer**: **-24**"
+  },
+  {
+    "question_id": "q_A3_005",
+    "concept_id": "A3",
+    "difficulty": 3,
+    "foundational_tags": ["A3"],
+    "interest_tags": ["technology"],
+    "question_text": "Calculate: (-20) Ã· (-4)",
+    "choices": [
+      {"choice_id": "a", "text": "-5"},
+      {"choice_id": "b", "text": "5"},
+      {"choice_id": "c", "text": "-16"},
+      {"choice_id": "d", "text": "16"}
+    ],
+    "correct_answer": "b",
+    "hint": "Negative divided by negative = positive!",
+    "explanation": "**Step 1**: Remember the sign rule.\nNegative Ã· Negative = Positive\n\n**Step 2**: Divide the absolute values.\n20 Ã· 4 = 5\n\n**Step 3**: Apply the sign.\nBoth negative = positive result\n\n**Answer**: **5**"
+  },
+  {
+    "question_id": "q_A3_006",
+    "concept_id": "A3",
+    "difficulty": 3,
+    "foundational_tags": ["A3", "A2"],
+    "interest_tags": ["sports"],
+    "question_text": "Calculate: -15 + 8 - 3",
+    "choices": [
+      {"choice_id": "a", "text": "-10"},
+      {"choice_id": "b", "text": "-4"},
+      {"choice_id": "c", "text": "4"},
+      {"choice_id": "d", "text": "10"}
+    ],
+    "correct_answer": "a",
+    "hint": "Work from left to right: first add, then subtract.",
+    "explanation": "**Step 1**: Start with the first operation.\n-15 + 8 = -7\n\n**Step 2**: Continue with the next operation.\n-7 - 3 = -10\n\n**Answer**: **-10**"
+  },
+  {
+    "question_id": "q_A3_007",
+    "concept_id": "A3",
+    "difficulty": 4,
+    "foundational_tags": ["A3"],
+    "interest_tags": ["nature"],
+    "question_text": "A submarine was at -45 meters. It descended another 30 meters. What is its new depth?",
+    "choices": [
+      {"choice_id": "a", "text": "-75 meters"},
+      {"choice_id": "b", "text": "-15 meters"},
+      {"choice_id": "c", "text": "15 meters"},
+      {"choice_id": "d", "text": "75 meters"}
+    ],
+    "correct_answer": "a",
+    "hint": "Descending means going more negative. Add a negative number.",
+    "explanation": "**Step 1**: Identify starting depth.\nStarting: -45 meters (below sea level)\n\n**Step 2**: Descending means adding a negative.\n-45 + (-30) = -45 - 30 = -75\n\n**Answer**: The new depth is **-75 meters**."
+  },
+  {
+    "question_id": "q_A4_001",
+    "concept_id": "A4",
+    "difficulty": 2,
+    "foundational_tags": ["A4"],
+    "interest_tags": ["food"],
+    "question_text": "Calculate: 1/4 + 1/4",
+    "choices": [
+      {"choice_id": "a", "text": "1/8"},
+      {"choice_id": "b", "text": "1/2"},
+      {"choice_id": "c", "text": "2/4"},
+      {"choice_id": "d", "text": "2/8"}
+    ],
+    "correct_answer": "b",
+    "hint": "Same denominator means just add the numerators!",
+    "explanation": "**Step 1**: Add the numerators (denominators are the same).\n1/4 + 1/4 = (1+1)/4 = 2/4\n\n**Step 2**: Simplify.\n2/4 = 1/2\n\n**Answer**: **1/2**"
+  },
+  {
+    "question_id": "q_A4_002",
+    "concept_id": "A4",
+    "difficulty": 2,
+    "foundational_tags": ["A4"],
+    "interest_tags": ["sports"],
+    "question_text": "Calculate: 3/5 - 1/5",
+    "choices": [
+      {"choice_id": "a", "text": "2/5"},
+      {"choice_id": "b", "text": "4/5"},
+      {"choice_id": "c", "text": "2/10"},
+      {"choice_id": "d", "text": "1/5"}
+    ],
+    "correct_answer": "a",
+    "hint": "Same denominator: just subtract the numerators!",
+    "explanation": "**Step 1**: Subtract numerators (denominator stays the same).\n3/5 - 1/5 = (3-1)/5 = 2/5\n\n**Step 2**: Check if it can be simplified.\n2/5 is already in simplest form.\n\n**Answer**: **2/5**"
+  },
+  {
+    "question_id": "q_A4_003",
+    "concept_id": "A4",
+    "difficulty": 3,
+    "foundational_tags": ["A4"],
+    "interest_tags": ["money"],
+    "question_text": "Calculate: 2/3 + 1/6",
+    "choices": [
+      {"choice_id": "a", "text": "3/9"},
+      {"choice_id": "b", "text": "5/6"},
+      {"choice_id": "c", "text": "3/6"},
+      {"choice_id": "d", "text": "1/2"}
+    ],
+    "correct_answer": "b",
+    "hint": "Find a common denominator first. 6 works for both!",
+    "explanation": "**Step 1**: Find common denominator (6).\n2/3 = 4/6 (multiply top and bottom by 2)\n\n**Step 2**: Add the fractions.\n4/6 + 1/6 = 5/6\n\n**Answer**: **5/6**"
+  },
+  {
+    "question_id": "q_A4_004",
+    "concept_id": "A4",
+    "difficulty": 3,
+    "foundational_tags": ["A4"],
+    "interest_tags": ["food"],
+    "question_text": "Calculate: 1/2 Ã— 3/4",
+    "choices": [
+      {"choice_id": "a", "text": "3/6"},
+      {"choice_id": "b", "text": "3/8"},
+      {"choice_id": "c", "text": "4/6"},
+      {"choice_id": "d", "text": "1/8"}
+    ],
+    "correct_answer": "b",
+    "hint": "Multiply numerators together, then denominators together.",
+    "explanation": "**Step 1**: Multiply the numerators.\n1 Ã— 3 = 3\n\n**Step 2**: Multiply the denominators.\n2 Ã— 4 = 8\n\n**Step 3**: Write the result.\n(1 Ã— 3)/(2 Ã— 4) = 3/8\n\n**Answer**: **3/8**"
+  },
+  {
+    "question_id": "q_A4_005",
+    "concept_id": "A4",
+    "difficulty": 3,
+    "foundational_tags": ["A4"],
+    "interest_tags": ["animals"],
+    "question_text": "Calculate: 2/5 Ã· 1/2",
+    "choices": [
+      {"choice_id": "a", "text": "2/10"},
+      {"choice_id": "b", "text": "4/5"},
+      {"choice_id": "c", "text": "1/5"},
+      {"choice_id": "d", "text": "5/4"}
+    ],
+    "correct_answer": "b",
+    "hint": "To divide fractions: multiply by the reciprocal of the second fraction!",
+    "explanation": "**Step 1**: Flip the second fraction (reciprocal).\n1/2 becomes 2/1\n\n**Step 2**: Change division to multiplication.\n2/5 Ã· 1/2 = 2/5 Ã— 2/1\n\n**Step 3**: Multiply.\n(2 Ã— 2)/(5 Ã— 1) = 4/5\n\n**Answer**: **4/5**"
+  },
+  {
+    "question_id": "q_A4_006",
+    "concept_id": "A4",
+    "difficulty": 2,
+    "foundational_tags": ["A4"],
+    "interest_tags": ["money"],
+    "question_text": "Convert 0.75 to a fraction in simplest form.",
+    "choices": [
+      {"choice_id": "a", "text": "75/100"},
+      {"choice_id": "b", "text": "3/4"},
+      {"choice_id": "c", "text": "7/10"},
+      {"choice_id": "d", "text": "15/20"}
+    ],
+    "correct_answer": "b",
+    "hint": "0.75 means 75 hundredths. Then simplify!",
+    "explanation": "**Step 1**: Write as a fraction.\n0.75 = 75/100\n\n**Step 2**: Simplify by dividing by GCF (25).\n75 Ã· 25 = 3\n100 Ã· 25 = 4\n\n**Answer**: **3/4**"
+  },
+  {
+    "question_id": "q_A4_007",
+    "concept_id": "A4",
+    "difficulty": 2,
+    "foundational_tags": ["A4"],
+    "interest_tags": ["sports"],
+    "question_text": "Calculate: 3.5 + 2.8",
+    "choices": [
+      {"choice_id": "a", "text": "5.3"},
+      {"choice_id": "b", "text": "6.3"},
+      {"choice_id": "c", "text": "6.13"},
+      {"choice_id": "d", "text": "5.13"}
+    ],
+    "correct_answer": "b",
+    "hint": "Line up the decimal points and add like whole numbers!",
+    "explanation": "**Step 1**: Line up decimal points.\n```\n  3.5\n+ 2.8\n-----\n```\n\n**Step 2**: Add column by column.\n- Tenths: 5 + 8 = 13 (write 3, carry 1)\n- Ones: 3 + 2 + 1 = 6\n\n**Answer**: **6.3**"
+  },
+  {
+    "question_id": "q_A5_001",
+    "concept_id": "A5",
+    "difficulty": 2,
+    "foundational_tags": ["A5", "A2"],
+    "interest_tags": ["food"],
+    "question_text": "Calculate: 5 + 3 Ã— 2",
+    "choices": [
+      {"choice_id": "a", "text": "16"},
+      {"choice_id": "b", "text": "11"},
+      {"choice_id": "c", "text": "13"},
+      {"choice_id": "d", "text": "10"}
+    ],
+    "correct_answer": "b",
+    "hint": "Remember PEMDAS: Multiplication comes before addition!",
+    "explanation": "**Step 1**: Identify the operations.\nAddition and multiplication are present.\n\n**Step 2**: Follow PEMDAS - multiply first.\n3 Ã— 2 = 6\n\n**Step 3**: Then add.\n5 + 6 = 11\n\n**Answer**: **11**"
+  },
+  {
+    "question_id": "q_A5_002",
+    "concept_id": "A5",
+    "difficulty": 2,
+    "foundational_tags": ["A5", "A2"],
+    "interest_tags": ["sports"],
+    "question_text": "Calculate: 20 - 8 Ã· 4",
+    "choices": [
+      {"choice_id": "a", "text": "3"},
+      {"choice_id": "b", "text": "18"},
+      {"choice_id": "c", "text": "12"},
+      {"choice_id": "d", "text": "6"}
+    ],
+    "correct_answer": "b",
+    "hint": "Division comes before subtraction in PEMDAS!",
+    "explanation": "**Step 1**: Follow PEMDAS - divide first.\n8 Ã· 4 = 2\n\n**Step 2**: Then subtract.\n20 - 2 = 18\n\n**Answer**: **18**"
+  },
+  {
+    "question_id": "q_A5_003",
+    "concept_id": "A5",
+    "difficulty": 3,
+    "foundational_tags": ["A5", "A2"],
+    "interest_tags": ["technology"],
+    "question_text": "Calculate: (6 + 2) Ã— 3",
+    "choices": [
+      {"choice_id": "a", "text": "12"},
+      {"choice_id": "b", "text": "24"},
+      {"choice_id": "c", "text": "30"},
+      {"choice_id": "d", "text": "18"}
+    ],
+    "correct_answer": "b",
+    "hint": "Parentheses first! Do what's inside before multiplying.",
+    "explanation": "**Step 1**: Calculate inside parentheses first.\n(6 + 2) = 8\n\n**Step 2**: Then multiply.\n8 Ã— 3 = 24\n\n**Answer**: **24**"
+  },
+  {
+    "question_id": "q_A5_004",
+    "concept_id": "A5",
+    "difficulty": 3,
+    "foundational_tags": ["A5", "A2"],
+    "interest_tags": ["money"],
+    "question_text": "Calculate: 15 - (3 + 2) Ã— 2",
+    "choices": [
+      {"choice_id": "a", "text": "20"},
+      {"choice_id": "b", "text": "5"},
+      {"choice_id": "c", "text": "10"},
+      {"choice_id": "d", "text": "25"}
+    ],
+    "correct_answer": "b",
+    "hint": "PEMDAS: Parentheses, then Multiplication, then Subtraction.",
+    "explanation": "**Step 1**: Calculate inside parentheses.\n(3 + 2) = 5\n\n**Step 2**: Multiply.\n5 Ã— 2 = 10\n\n**Step 3**: Subtract.\n15 - 10 = 5\n\n**Answer**: **5**"
+  },
+  {
+    "question_id": "q_A5_005",
+    "concept_id": "A5",
+    "difficulty": 4,
+    "foundational_tags": ["A5", "A2"],
+    "interest_tags": ["animals"],
+    "question_text": "Calculate: 24 Ã· 6 + 3 Ã— 2",
+    "choices": [
+      {"choice_id": "a", "text": "2"},
+      {"choice_id": "b", "text": "10"},
+      {"choice_id": "c", "text": "12"},
+      {"choice_id": "d", "text": "14"}
+    ],
+    "correct_answer": "b",
+    "hint": "Do division and multiplication first (left to right), then addition.",
+    "explanation": "**Step 1**: Do division first.\n24 Ã· 6 = 4\n\n**Step 2**: Do multiplication.\n3 Ã— 2 = 6\n\n**Step 3**: Add the results.\n4 + 6 = 10\n\n**Answer**: **10**"
+  },
+  {
+    "question_id": "q_A5_006",
+    "concept_id": "A5",
+    "difficulty": 4,
+    "foundational_tags": ["A5", "A2"],
+    "interest_tags": ["nature"],
+    "question_text": "Calculate: 50 - 2 Ã— (5 + 3)",
+    "choices": [
+      {"choice_id": "a", "text": "34"},
+      {"choice_id": "b", "text": "384"},
+      {"choice_id": "c", "text": "42"},
+      {"choice_id": "d", "text": "26"}
+    ],
+    "correct_answer": "a",
+    "hint": "Parentheses first, then multiplication, then subtraction!",
+    "explanation": "**Step 1**: Calculate parentheses.\n(5 + 3) = 8\n\n**Step 2**: Multiply.\n2 Ã— 8 = 16\n\n**Step 3**: Subtract.\n50 - 16 = 34\n\n**Answer**: **34**"
+  },
+  {
+    "question_id": "q_A5_007",
+    "concept_id": "A5",
+    "difficulty": 4,
+    "foundational_tags": ["A5", "A2"],
+    "interest_tags": ["sports"],
+    "question_text": "Calculate: (18 + 6) Ã· (4 - 1)",
+    "choices": [
+      {"choice_id": "a", "text": "6"},
+      {"choice_id": "b", "text": "8"},
+      {"choice_id": "c", "text": "12"},
+      {"choice_id": "d", "text": "3"}
+    ],
+    "correct_answer": "b",
+    "hint": "Do both sets of parentheses first, then divide!",
+    "explanation": "**Step 1**: Calculate first parentheses.\n(18 + 6) = 24\n\n**Step 2**: Calculate second parentheses.\n(4 - 1) = 3\n\n**Step 3**: Divide.\n24 Ã· 3 = 8\n\n**Answer**: **8**"
+  },
+  {
+    "question_id": "q_A6.1_001",
+    "concept_id": "A6.1",
+    "difficulty": 2,
+    "foundational_tags": ["A6.1", "A2"],
+    "interest_tags": ["technology"],
+    "question_text": "Calculate: 2Â³",
+    "choices": [
+      {"choice_id": "a", "text": "6"},
+      {"choice_id": "b", "text": "8"},
+      {"choice_id": "c", "text": "9"},
+      {"choice_id": "d", "text": "5"}
+    ],
+    "correct_answer": "b",
+    "hint": "2Â³ means 2 Ã— 2 Ã— 2 (multiply 2 by itself 3 times).",
+    "explanation": "**Step 1**: Understand exponent notation.\n2Â³ = 2 Ã— 2 Ã— 2\n\n**Step 2**: Calculate step by step.\n2 Ã— 2 = 4\n4 Ã— 2 = 8\n\n**Answer**: **8**"
+  },
+  {
+    "question_id": "q_A6.1_002",
+    "concept_id": "A6.1",
+    "difficulty": 2,
+    "foundational_tags": ["A6.1"],
+    "interest_tags": ["food"],
+    "question_text": "Calculate: 5Â²",
+    "choices": [
+      {"choice_id": "a", "text": "7"},
+      {"choice_id": "b", "text": "10"},
+      {"choice_id": "c", "text": "25"},
+      {"choice_id": "d", "text": "15"}
+    ],
+    "correct_answer": "c",
+    "hint": "5Â² means 5 Ã— 5 (5 squared).",
+    "explanation": "**Step 1**: Expand the exponent.\n5Â² = 5 Ã— 5\n\n**Step 2**: Multiply.\n5 Ã— 5 = 25\n\n**Answer**: **25**"
+  },
+  {
+    "question_id": "q_A6.1_003",
+    "concept_id": "A6.1",
+    "difficulty": 2,
+    "foundational_tags": ["A6.1"],
+    "interest_tags": ["animals"],
+    "question_text": "What is 10â´?",
+    "choices": [
+      {"choice_id": "a", "text": "40"},
+      {"choice_id": "b", "text": "1,000"},
+      {"choice_id": "c", "text": "10,000"},
+      {"choice_id": "d", "text": "100"}
+    ],
+    "correct_answer": "c",
+    "hint": "10â´ means four zeros after the 1!",
+    "explanation": "**Step 1**: Recognize the pattern with base 10.\n10Â¹ = 10\n10Â² = 100\n10Â³ = 1,000\n10â´ = 10,000\n\n**Step 2**: Count the zeros.\nThe exponent tells you how many zeros.\n\n**Answer**: **10,000**"
+  },
+  {
+    "question_id": "q_A6.1_004",
+    "concept_id": "A6.1",
+    "difficulty": 3,
+    "foundational_tags": ["A6.1"],
+    "interest_tags": ["sports"],
+    "question_text": "Calculate: 3â´",
+    "choices": [
+      {"choice_id": "a", "text": "12"},
+      {"choice_id": "b", "text": "27"},
+      {"choice_id": "c", "text": "64"},
+      {"choice_id": "d", "text": "81"}
+    ],
+    "correct_answer": "d",
+    "hint": "3â´ = 3 Ã— 3 Ã— 3 Ã— 3",
+    "explanation": "**Step 1**: Write out repeated multiplication.\n3â´ = 3 Ã— 3 Ã— 3 Ã— 3\n\n**Step 2**: Calculate step by step.\n3 Ã— 3 = 9\n9 Ã— 3 = 27\n27 Ã— 3 = 81\n\n**Answer**: **81**"
+  },
+  {
+    "question_id": "q_A6.2_001",
+    "concept_id": "A6.2",
+    "difficulty": 3,
+    "foundational_tags": ["A6.2", "A6.1"],
+    "interest_tags": ["technology"],
+    "question_text": "Simplify: xÂ³ Ã— xÂ²",
+    "choices": [
+      {"choice_id": "a", "text": "xâµ"},
+      {"choice_id": "b", "text": "xâ¶"},
+      {"choice_id": "c", "text": "x"},
+      {"choice_id": "d", "text": "2xâµ"}
+    ],
+    "correct_answer": "a",
+    "hint": "When multiplying same base, add the exponents!",
+    "explanation": "**Step 1**: Apply product rule for exponents.\nxáµƒ Ã— xáµ‡ = xáµƒâºáµ‡\n\n**Step 2**: Add the exponents.\nxÂ³ Ã— xÂ² = xÂ³âºÂ² = xâµ\n\n**Answer**: **xâµ**"
+  },
+  {
+    "question_id": "q_A6.2_002",
+    "concept_id": "A6.2",
+    "difficulty": 3,
+    "foundational_tags": ["A6.2", "A6.1"],
+    "interest_tags": ["nature"],
+    "question_text": "Simplify: (yÂ²)â´",
+    "choices": [
+      {"choice_id": "a", "text": "yâ¶"},
+      {"choice_id": "b", "text": "yâ¸"},
+      {"choice_id": "c", "text": "2yâ´"},
+      {"choice_id": "d", "text": "yÂ²"}
+    ],
+    "correct_answer": "b",
+    "hint": "Power to a power: multiply the exponents!",
+    "explanation": "**Step 1**: Apply power rule.\n(xáµƒ)áµ‡ = xáµƒË£áµ‡\n\n**Step 2**: Multiply exponents.\n(yÂ²)â´ = yÂ²Ë£â´ = yâ¸\n\n**Answer**: **yâ¸**"
+  },
+  {
+    "question_id": "q_A6.2_003",
+    "concept_id": "A6.2",
+    "difficulty": 3,
+    "foundational_tags": ["A6.2"],
+    "interest_tags": ["money"],
+    "question_text": "Simplify: aâ¶ Ã· aÂ²",
+    "choices": [
+      {"choice_id": "a", "text": "aÂ³"},
+      {"choice_id": "b", "text": "aâ´"},
+      {"choice_id": "c", "text": "aâ¸"},
+      {"choice_id": "d", "text": "3a"}
+    ],
+    "correct_answer": "b",
+    "hint": "When dividing same base, subtract the exponents!",
+    "explanation": "**Step 1**: Apply quotient rule.\nxáµƒ Ã· xáµ‡ = xáµƒâ»áµ‡\n\n**Step 2**: Subtract exponents.\naâ¶ Ã· aÂ² = aâ¶â»Â² = aâ´\n\n**Answer**: **aâ´**"
+  },
+  {
+    "question_id": "q_A6.3_001",
+    "concept_id": "A6.3",
+    "difficulty": 3,
+    "foundational_tags": ["A6.3", "A6.2"],
+    "interest_tags": ["technology"],
+    "question_text": "What is 5â°?",
+    "choices": [
+      {"choice_id": "a", "text": "0"},
+      {"choice_id": "b", "text": "1"},
+      {"choice_id": "c", "text": "5"},
+      {"choice_id": "d", "text": "undefined"}
+    ],
+    "correct_answer": "b",
+    "hint": "Any number to the zero power equals 1!",
+    "explanation": "**Step 1**: Apply zero exponent rule.\nFor any nonzero number b: bâ° = 1\n\n**Step 2**: Apply to this problem.\n5â° = 1\n\n**Answer**: **1**"
+  },
+  {
+    "question_id": "q_A6.3_002",
+    "concept_id": "A6.3",
+    "difficulty": 3,
+    "foundational_tags": ["A6.3", "A4"],
+    "interest_tags": ["sports"],
+    "question_text": "Calculate: 2â»Â³",
+    "choices": [
+      {"choice_id": "a", "text": "-8"},
+      {"choice_id": "b", "text": "1/8"},
+      {"choice_id": "c", "text": "-6"},
+      {"choice_id": "d", "text": "8"}
+    ],
+    "correct_answer": "b",
+    "hint": "Negative exponent means reciprocal: bâ»â¿ = 1/bâ¿",
+    "explanation": "**Step 1**: Apply negative exponent rule.\n2â»Â³ = 1/2Â³\n\n**Step 2**: Calculate the positive exponent.\n2Â³ = 8\n\n**Step 3**: Write as fraction.\n1/2Â³ = 1/8\n\n**Answer**: **1/8**"
+  },
+  {
+    "question_id": "q_A6.3_003",
+    "concept_id": "A6.3",
+    "difficulty": 4,
+    "foundational_tags": ["A6.3", "A4"],
+    "interest_tags": ["money"],
+    "question_text": "Simplify: xâ»Â² Ã— xâµ",
+    "choices": [
+      {"choice_id": "a", "text": "xÂ³"},
+      {"choice_id": "b", "text": "xâ·"},
+      {"choice_id": "c", "text": "xâ»Â³"},
+      {"choice_id": "d", "text": "1/xÂ³"}
+    ],
+    "correct_answer": "a",
+    "hint": "Add the exponents: -2 + 5 = ?",
+    "explanation": "**Step 1**: Apply product rule (add exponents).\nxâ»Â² Ã— xâµ = xâ»Â²âºâµ\n\n**Step 2**: Add the exponents.\n-2 + 5 = 3\n\n**Step 3**: Write result.\nxÂ³\n\n**Answer**: **xÂ³**"
+  },
+  {
+    "question_id": "q_A7_001",
+    "concept_id": "A7",
+    "difficulty": 2,
+    "foundational_tags": ["A7", "A2"],
+    "interest_tags": ["sports"],
+    "question_text": "Which property is shown? 5 + 7 = 7 + 5",
+    "choices": [
+      {"choice_id": "a", "text": "Associative"},
+      {"choice_id": "b", "text": "Commutative"},
+      {"choice_id": "c", "text": "Distributive"},
+      {"choice_id": "d", "text": "Identity"}
+    ],
+    "correct_answer": "b",
+    "hint": "Commutative means you can swap the order!",
+    "explanation": "**Step 1**: Identify what changed.\nThe order of 5 and 7 was swapped.\n\n**Step 2**: Name the property.\nCommutative Property: a + b = b + a\n\n**Answer**: **Commutative Property**"
+  },
+  {
+    "question_id": "q_A7_002",
+    "concept_id": "A7",
+    "difficulty": 3,
+    "foundational_tags": ["A7"],
+    "interest_tags": ["food"],
+    "question_text": "Simplify using the distributive property: 3(x + 5)",
+    "choices": [
+      {"choice_id": "a", "text": "3x + 5"},
+      {"choice_id": "b", "text": "3x + 15"},
+      {"choice_id": "c", "text": "x + 15"},
+      {"choice_id": "d", "text": "8x"}
+    ],
+    "correct_answer": "b",
+    "hint": "Distribute the 3 to BOTH terms inside the parentheses!",
+    "explanation": "**Step 1**: Apply distributive property.\na(b + c) = ab + ac\n\n**Step 2**: Distribute 3.\n3(x + 5) = 3Â·x + 3Â·5\n\n**Step 3**: Simplify.\n= 3x + 15\n\n**Answer**: **3x + 15**"
+  },
+  {
+    "question_id": "q_A7_003",
+    "concept_id": "A7",
+    "difficulty": 3,
+    "foundational_tags": ["A7"],
+    "interest_tags": ["animals"],
+    "question_text": "Which property is shown? (2 Ã— 3) Ã— 4 = 2 Ã— (3 Ã— 4)",
+    "choices": [
+      {"choice_id": "a", "text": "Commutative"},
+      {"choice_id": "b", "text": "Associative"},
+      {"choice_id": "c", "text": "Distributive"},
+      {"choice_id": "d", "text": "Identity"}
+    ],
+    "correct_answer": "b",
+    "hint": "Associative means you can regroup (move parentheses)!",
+    "explanation": "**Step 1**: Identify what changed.\nThe grouping (parentheses) moved.\n\n**Step 2**: Name the property.\nAssociative Property: (a Ã— b) Ã— c = a Ã— (b Ã— c)\n\n**Answer**: **Associative Property**"
+  },
+  {
+    "question_id": "q_A7_004",
+    "concept_id": "A7",
+    "difficulty": 4,
+    "foundational_tags": ["A7", "A5"],
+    "interest_tags": ["money"],
+    "question_text": "Simplify: 2(3x + 4) - 5",
+    "choices": [
+      {"choice_id": "a", "text": "6x + 3"},
+      {"choice_id": "b", "text": "6x + 13"},
+      {"choice_id": "c", "text": "6x - 1"},
+      {"choice_id": "d", "text": "5x + 3"}
+    ],
+    "correct_answer": "a",
+    "hint": "Distribute first, then subtract!",
+    "explanation": "**Step 1**: Distribute 2.\n2(3x + 4) = 6x + 8\n\n**Step 2**: Subtract 5.\n6x + 8 - 5 = 6x + 3\n\n**Answer**: **6x + 3**"
+  },
+  {
+    "question_id": "q_B1_001",
+    "concept_id": "B1",
+    "difficulty": 2,
+    "foundational_tags": ["B1"],
+    "interest_tags": ["technology"],
+    "question_text": "In the expression 5x + 3, what is the coefficient of x?",
+    "choices": [
+      {"choice_id": "a", "text": "5"},
+      {"choice_id": "b", "text": "3"},
+      {"choice_id": "c", "text": "x"},
+      {"choice_id": "d", "text": "8"}
+    ],
+    "correct_answer": "a",
+    "hint": "The coefficient is the number multiplied by the variable!",
+    "explanation": "**Step 1**: Identify the parts of the term.\nIn 5x, the 5 is multiplied by x.\n\n**Step 2**: Define coefficient.\nThe coefficient is the number in front of the variable.\n\n**Answer**: The coefficient is **5**."
+  },
+  {
+    "question_id": "q_B1_002",
+    "concept_id": "B1",
+    "difficulty": 2,
+    "foundational_tags": ["B1"],
+    "interest_tags": ["sports"],
+    "question_text": "How many terms are in the expression: 3x + 7 - 2y?",
+    "choices": [
+      {"choice_id": "a", "text": "2"},
+      {"choice_id": "b", "text": "3"},
+      {"choice_id": "c", "text": "4"},
+      {"choice_id": "d", "text": "5"}
+    ],
+    "correct_answer": "b",
+    "hint": "Terms are separated by + or - signs!",
+    "explanation": "**Step 1**: Identify each term.\n- Term 1: 3x\n- Term 2: 7\n- Term 3: -2y\n\n**Step 2**: Count them.\nThere are 3 terms.\n\n**Answer**: **3 terms**"
+  },
+  {
+    "question_id": "q_B1_003",
+    "concept_id": "B1",
+    "difficulty": 3,
+    "foundational_tags": ["B1", "A7"],
+    "interest_tags": ["money"],
+    "question_text": "Combine like terms: 4x + 5 + 2x - 3",
+    "choices": [
+      {"choice_id": "a", "text": "6x + 2"},
+      {"choice_id": "b", "text": "6x + 8"},
+      {"choice_id": "c", "text": "11x + 2"},
+      {"choice_id": "d", "text": "4x + 7"}
+    ],
+    "correct_answer": "a",
+    "hint": "Combine x terms together, and constant terms together!",
+    "explanation": "**Step 1**: Group like terms.\n(4x + 2x) + (5 - 3)\n\n**Step 2**: Combine each group.\n- x terms: 4x + 2x = 6x\n- Constants: 5 - 3 = 2\n\n**Answer**: **6x + 2**"
+  },
+  {
+    "question_id": "q_B2_001",
+    "concept_id": "B2",
+    "difficulty": 2,
+    "foundational_tags": ["B2", "B1", "A5"],
+    "interest_tags": ["food"],
+    "question_text": "Evaluate 3x + 5 when x = 4",
+    "choices": [
+      {"choice_id": "a", "text": "12"},
+      {"choice_id": "b", "text": "17"},
+      {"choice_id": "c", "text": "32"},
+      {"choice_id": "d", "text": "9"}
+    ],
+    "correct_answer": "b",
+    "hint": "Replace x with 4, then calculate!",
+    "explanation": "**Step 1**: Substitute x = 4.\n3(4) + 5\n\n**Step 2**: Multiply first (PEMDAS).\n3 Ã— 4 = 12\n\n**Step 3**: Add.\n12 + 5 = 17\n\n**Answer**: **17**"
+  },
+  {
+    "question_id": "q_B2_002",
+    "concept_id": "B2",
+    "difficulty": 3,
+    "foundational_tags": ["B2", "A5"],
+    "interest_tags": ["sports"],
+    "question_text": "Evaluate 2xÂ² - 3 when x = 5",
+    "choices": [
+      {"choice_id": "a", "text": "47"},
+      {"choice_id": "b", "text": "22"},
+      {"choice_id": "c", "text": "97"},
+      {"choice_id": "d": "text", "text": "27"}
+    ],
+    "correct_answer": "a",
+    "hint": "Calculate the exponent first, then multiply, then subtract!",
+    "explanation": "**Step 1**: Substitute x = 5.\n2(5)Â² - 3\n\n**Step 2**: Calculate exponent.\n5Â² = 25\n\n**Step 3**: Multiply.\n2 Ã— 25 = 50\n\n**Step 4**: Subtract.\n50 - 3 = 47\n\n**Answer**: **47**"
+  },
+  {
+    "question_id": "q_B3_001",
+    "concept_id": "B3",
+    "difficulty": 2,
+    "foundational_tags": ["B3", "B2"],
+    "interest_tags": ["money"],
+    "question_text": "Solve for x: x + 7 = 15",
+    "choices": [
+      {"choice_id": "a", "text": "8"},
+      {"choice_id": "b", "text": "22"},
+      {"choice_id": "c", "text": "7"},
+      {"choice_id": "d", "text": "15"}
+    ],
+    "correct_answer": "a",
+    "hint": "Subtract 7 from both sides to isolate x!",
+    "explanation": "**Step 1**: Isolate x by subtracting 7.\nx + 7 - 7 = 15 - 7\n\n**Step 2**: Simplify.\nx = 8\n\n**Answer**: **x = 8**"
+  },
+  {
+    "question_id": "q_B3_002",
+    "concept_id": "B3",
+    "difficulty": 2,
+    "foundational_tags": ["B3"],
+    "interest_tags": ["animals"],
+    "question_text": "Solve for y: 4y = 20",
+    "choices": [
+      {"choice_id": "a", "text": "5"},
+      {"choice_id": "b", "text": "16"},
+      {"choice_id": "c", "text": "24"},
+      {"choice_id": "d", "text": "80"}
+    ],
+    "correct_answer": "a",
+    "hint": "Divide both sides by 4!",
+    "explanation": "**Step 1**: Isolate y by dividing by 4.\n4y Ã· 4 = 20 Ã· 4\n\n**Step 2**: Simplify.\ny = 5\n\n**Answer**: **y = 5**"
+  },
+  {
+    "question_id": "q_B3_003",
+    "concept_id": "B3",
+    "difficulty": 3,
+    "foundational_tags": ["B3", "A3"],
+    "interest_tags": ["sports"],
+    "question_text": "Solve for x: x - 9 = -3",
+    "choices": [
+      {"choice_id": "a", "text": "6"},
+      {"choice_id": "b", "text": "-12"},
+      {"choice_id": "c", "text": "12"},
+      {"choice_id": "d", "text": "-6"}
+    ],
+    "correct_answer": "a",
+    "hint": "Add 9 to both sides!",
+    "explanation": "**Step 1**: Add 9 to both sides.\nx - 9 + 9 = -3 + 9\n\n**Step 2**: Simplify.\nx = 6\n\n**Answer**: **x = 6**"
+  },
+  {
+    "question_id": "q_B4_001",
+    "concept_id": "B4",
+    "difficulty": 3,
+    "foundational_tags": ["B4", "B3", "A7"],
+    "interest_tags": ["technology"],
+    "question_text": "Solve for x: 2x + 5 = 13",
+    "choices": [
+      {"choice_id": "a", "text": "4"},
+      {"choice_id": "b", "text": "9"},
+      {"choice_id": "c", "text": "6"},
+      {"choice_id": "d", "text": "8"}
+    ],
+    "correct_answer": "a",
+    "hint": "First subtract 5, then divide by 2!",
+    "explanation": "**Step 1**: Subtract 5 from both sides.\n2x + 5 - 5 = 13 - 5\n2x = 8\n\n**Step 2**: Divide both sides by 2.\n2x Ã· 2 = 8 Ã· 2\nx = 4\n\n**Answer**: **x = 4**"
+  },
+  {
+    "question_id": "q_B4_002",
+    "concept_id": "B4",
+    "difficulty": 3,
+    "foundational_tags": ["B4", "A7"],
+    "interest_tags": ["money"],
+    "question_text": "Solve for y: 3(y - 2) = 12",
+    "choices": [
+      {"choice_id": "a", "text": "6"},
+      {"choice_id": "b", "text": "4"},
+      {"choice_id": "c", "text": "2"},
+      {"choice_id": "d", "text": "8"}
+    ],
+    "correct_answer": "a",
+    "hint": "Distribute first, or divide both sides by 3 first!",
+    "explanation": "**Step 1**: Divide both sides by 3.\n3(y - 2) Ã· 3 = 12 Ã· 3\ny - 2 = 4\n\n**Step 2**: Add 2 to both sides.\ny - 2 + 2 = 4 + 2\ny = 6\n\n**Answer**: **y = 6**"
+  },
+  {
+    "question_id": "q_B4_003",
+    "concept_id": "B4",
+    "difficulty": 4,
+    "foundational_tags": ["B4", "B3", "A7"],
+    "interest_tags": ["sports"],
+    "question_text": "Solve for x: 5x - 3 = 2x + 9",
+    "choices": [
+      {"choice_id": "a", "text": "2"},
+      {"choice_id": "b", "text": "3"},
+      {"choice_id": "c", "text": "4"},
+      {"choice_id": "d", "text": "6"}
+    ],
+    "correct_answer": "c",
+    "hint": "Get all x terms on one side, constants on the other!",
+    "explanation": "**Step 1**: Subtract 2x from both sides.\n5x - 2x - 3 = 2x - 2x + 9\n3x - 3 = 9\n\n**Step 2**: Add 3 to both sides.\n3x - 3 + 3 = 9 + 3\n3x = 12\n\n**Step 3**: Divide by 3.\nx = 4\n\n**Answer**: **x = 4**"
+  },
+  {
+    "question_id": "q_B5_001",
+    "concept_id": "B5",
+    "difficulty": 3,
+    "foundational_tags": ["B5", "B2"],
+    "interest_tags": ["technology"],
+    "question_text": "What is the slope of the line y = 3x + 2?",
+    "choices": [
+      {"choice_id": "a", "text": "3"},
+      {"choice_id": "b", "text": "2"},
+      {"choice_id": "c", "text": "5"},
+      {"choice_id": "d", "text": "1"}
+    ],
+    "correct_answer": "a",
+    "hint": "In y = mx + b, m is the slope!",
+    "explanation": "**Step 1**: Identify the form.\nThis is in slope-intercept form: y = mx + b\n\n**Step 2**: Find m (the slope).\nIn y = 3x + 2, m = 3\n\n**Answer**: The slope is **3**."
+  },
+  {
+    "question_id": "q_B5_002",
+    "concept_id": "B5",
+    "difficulty": 3,
+    "foundational_tags": ["B5"],
+    "interest_tags": ["money"],
+    "question_text": "What is the y-intercept of y = -2x + 5?",
+    "choices": [
+      {"choice_id": "a", "text": "-2"},
+      {"choice_id": "b", "text": "5"},
+      {"choice_id": "c", "text": "3"},
+      {"choice_id": "d", "text": "2"}
+    ],
+    "correct_answer": "b",
+    "hint": "The y-intercept is b in y = mx + b!",
+    "explanation": "**Step 1**: Identify the form.\ny = mx + b (slope-intercept form)\n\n**Step 2**: Find b (the y-intercept).\nIn y = -2x + 5, b = 5\n\n**Answer**: The y-intercept is **5**."
+  },
+  {
+    "question_id": "q_B5_003",
+    "concept_id": "B5",
+    "difficulty": 4,
+    "foundational_tags": ["B5", "B2"],
+    "interest_tags": ["sports"],
+    "question_text": "Find the slope between points (2, 3) and (6, 11).",
+    "choices": [
+      {"choice_id": "a", "text": "2"},
+      {"choice_id": "b", "text": "4"},
+      {"choice_id": "c", "text": "1/2"},
+      {"choice_id": "d", "text": "8"}
+    ],
+    "correct_answer": "a",
+    "hint": "Use slope formula: m = (yâ‚‚ - yâ‚)/(xâ‚‚ - xâ‚)",
+    "explanation": "**Step 1**: Use slope formula.\nm = (yâ‚‚ - yâ‚)/(xâ‚‚ - xâ‚)\n\n**Step 2**: Plug in values.\nm = (11 - 3)/(6 - 2)\n\n**Step 3**: Calculate.\nm = 8/4 = 2\n\n**Answer**: The slope is **2**."
+  }
+]

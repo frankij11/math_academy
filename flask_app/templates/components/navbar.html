@@ -1,0 +1,23 @@
+{% set uid = session.get('user_id') %}
+<nav class="navbar">
+  <div class="navbar__inner">
+    <a href="{{ url_for('landing.home') }}" class="navbar__brand">
+      <span class="navbar__brand-mark">A</span>
+      <span>{{ APP_NAME }}</span>
+    </a>
+    <div class="navbar__links">
+      {% if uid %}
+        <a href="{{ url_for('dashboard.home') }}" class="navbar__link">Dashboard</a>
+        <a href="{{ url_for('students.list_view') }}" class="navbar__link">Students</a>
+        <a href="{{ url_for('landing.pricing') }}" class="navbar__link">Plans</a>
+        <form method="post" action="{{ url_for('auth.logout') }}" style="display:inline">
+          <button type="submit" class="btn btn--ghost btn--sm">Sign out</button>
+        </form>
+      {% else %}
+        <a href="{{ url_for('landing.pricing') }}" class="navbar__link">Pricing</a>
+        <a href="{{ url_for('auth.login') }}" class="navbar__link">Sign in</a>
+        <a href="{{ url_for('auth.signup_view') }}" class="btn btn--primary btn--sm">Get started</a>
+      {% endif %}
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,275 @@
+{% extends 'base.html' %}
+{% block title %}{{ APP_NAME }} — every kid is a math kid{% endblock %}
+
+{% block content %}
+
+{# =========================================================================
+   HERO — "we're all math people, some are missing building blocks"
+   ========================================================================= #}
+<section class="hero">
+  <div class="container stack">
+    <span class="hero__eyebrow anim-fade-in">Algebra-first · Built on the blocks below it</span>
+    <h1 class="hero__title anim-slide-up">
+      We're <em>all</em> math people.<br>
+      Some of us are missing the building blocks.
+    </h1>
+    <p class="hero__subtitle anim-slide-up" style="animation-delay:120ms">
+      Every math topic stacks on what came before. When your kid struggles with
+      algebra, it's almost always a missing piece from three years ago. We find
+      it. We fix it.
+    </p>
+    <div class="row" style="justify-content:center;">
+      <a href="#demo" class="btn btn--primary btn--lg" data-scroll="demo">Try a sample question</a>
+      <a href="#how" class="btn btn--ghost btn--lg" data-scroll="how">See how it works</a>
+    </div>
+  </div>
+</section>
+
+{# =========================================================================
+   BUILDING BLOCKS — the key visual differentiator
+   ========================================================================= #}
+<section class="container" id="how" style="padding:var(--space-10) var(--space-5);">
+  <div style="text-align:center;max-width:640px;margin:0 auto var(--space-6);">
+    <h2 style="font-size:clamp(1.5rem,3vw,2.25rem);margin-bottom:var(--space-3);">
+      Math is a pyramid. Here's what yours looks like.
+    </h2>
+    <p style="color:var(--text-secondary);">
+      Every concept builds on the ones below. Blocks fill in as your kid gets
+      questions right. When something feels hard, it's because a block
+      underneath is shaky.
+    </p>
+  </div>
+
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:var(--space-5);">
+
+    {# ---- Day 1: blank pyramid ---- #}
+    <div class="pyramid anim-fade-in">
+      <div class="pyramid__label">Day 1 — blank slate</div>
+      <div class="pyramid__apex pyramid__apex--empty">
+        <span class="pyramid__apex-icon">🎯</span>
+        <div class="pyramid__apex-label">Goal</div>
+        <div class="pyramid__apex-name">Solve Linear Equations</div>
+      </div>
+      <div class="pyramid__row pyramid__row--1">
+        <div class="blk blk--empty">Eval Expr</div>
+        <div class="blk blk--empty">Integer Ops</div>
+      </div>
+      <div class="pyramid__row pyramid__row--2">
+        <div class="blk blk--empty">Variables</div>
+        <div class="blk blk--empty">PEMDAS</div>
+        <div class="blk blk--empty">Fractions</div>
+      </div>
+      <div class="pyramid__row pyramid__row--3">
+        <div class="blk blk--empty">Exponents</div>
+        <div class="blk blk--empty">Negatives</div>
+        <div class="blk blk--empty">Properties</div>
+        <div class="blk blk--empty">Long Div</div>
+      </div>
+      <div class="pyramid__row pyramid__row--4">
+        <div class="blk blk--empty">Number Sense</div>
+        <div class="blk blk--empty">Add / Sub</div>
+        <div class="blk blk--empty">Multiply</div>
+        <div class="blk blk--empty">Place Value</div>
+        <div class="blk blk--empty">Counting</div>
+      </div>
+    </div>
+
+    {# ---- Day 14: gaps identified ---- #}
+    <div class="pyramid anim-fade-in"
+         style="animation-delay:180ms;border-color:var(--color-teal-200);">
+      <div class="pyramid__label" style="color:var(--brand-strong);">
+        Day 14 — climbing toward the goal
+      </div>
+      <div class="pyramid__apex pyramid__apex--empty">
+        <span class="pyramid__apex-icon">🎯</span>
+        <div class="pyramid__apex-label">Goal</div>
+        <div class="pyramid__apex-name">Solve Linear Equations</div>
+      </div>
+      <div class="pyramid__row pyramid__row--1">
+        <div class="blk blk--developing">Eval Expr</div>
+        <div class="blk blk--empty">Integer Ops</div>
+      </div>
+      <div class="pyramid__row pyramid__row--2">
+        <div class="blk blk--developing">Variables</div>
+        <div class="blk blk--developing">PEMDAS</div>
+        <div class="blk blk--weak blk--pulse">Fractions</div>
+      </div>
+      <div class="pyramid__row pyramid__row--3">
+        <div class="blk blk--mastered">Exponents</div>
+        <div class="blk blk--mastered">Negatives</div>
+        <div class="blk blk--developing">Properties</div>
+        <div class="blk blk--mastered">Long Div</div>
+      </div>
+      <div class="pyramid__row pyramid__row--4">
+        <div class="blk blk--mastered">Number Sense</div>
+        <div class="blk blk--mastered">Add / Sub</div>
+        <div class="blk blk--mastered">Multiply</div>
+        <div class="blk blk--mastered">Place Value</div>
+        <div class="blk blk--mastered">Counting</div>
+      </div>
+    </div>
+
+  </div>
+
+  {# Orange callout highlighting the problem ---- #}
+  <div style="max-width:560px;margin:var(--space-5) auto 0;background:#fff7ed;
+              border:1px solid #fb923c;border-radius:var(--radius-lg);
+              padding:var(--space-4) var(--space-5);">
+    <div class="row" style="align-items:flex-start;gap:var(--space-3);flex-wrap:nowrap;">
+      <div style="font-size:1.4rem;flex-shrink:0;">👆</div>
+      <div>
+        <div style="font-weight:700;color:#9a3412;margin-bottom:4px;">
+          See the crack in the middle? That's the whole problem.
+        </div>
+        <div style="color:var(--text-secondary);font-size:.95rem;line-height:1.5;">
+          Noor's Fractions block is shaky — and every block above it is
+          wobbling because of it. We don't climb higher until the pyramid is
+          stable. <strong>The goal at the top gets easier the second the
+          crack gets patched.</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  {# Legend ---- #}
+  <div class="tower-legend">
+    <span class="tower-legend__item">
+      <span class="tower-legend__dot"
+            style="background:linear-gradient(135deg,var(--color-teal-400),var(--color-teal-600));
+                   border-color:var(--color-teal-600);"></span>
+      Mastered
+    </span>
+    <span class="tower-legend__item">
+      <span class="tower-legend__dot"
+            style="background:var(--bg-brand-soft);border-color:var(--color-teal-300);"></span>
+      Developing
+    </span>
+    <span class="tower-legend__item">
+      <span class="tower-legend__dot"
+            style="background:#fff7ed;border-color:#fb923c;"></span>
+      Needs work
+    </span>
+    <span class="tower-legend__item">
+      <span class="tower-legend__dot"
+            style="border-color:var(--color-ink-300);border-style:dashed;"></span>
+      Not yet
+    </span>
+  </div>
+</section>
+
+{# =========================================================================
+   INLINE DEMO — 3 sample questions (client-side only, not tracked)
+   The REAL free questions happen after signup.
+   ========================================================================= #}
+<section class="container container-narrow" id="demo"
+         style="padding:var(--space-8) var(--space-5);">
+  <div style="text-align:center;margin-bottom:var(--space-5);">
+    <span class="hero__eyebrow">3 sample questions · See how it works</span>
+    <h2 style="font-size:clamp(1.5rem,3vw,2rem);margin:var(--space-3) 0 var(--space-2);">
+      Try it right here.
+    </h2>
+    <p style="color:var(--text-secondary);">
+      Three examples. Watch the foundation blocks light up.
+      Sign up free to start practicing for real.
+    </p>
+  </div>
+
+  <div class="card" id="demo-card" style="padding:var(--space-5);">
+    <div id="demo-mini-tower" style="margin-bottom:var(--space-4);display:flex;
+         flex-direction:column;align-items:center;gap:4px;">
+      <div class="pyramid__label" style="margin-bottom:4px;">Your pyramid so far</div>
+      <div class="pyramid__apex pyramid__apex--empty"
+           style="min-width:160px;padding:8px 12px;opacity:.7;">
+        <span class="pyramid__apex-icon" style="font-size:1rem;">🔒</span>
+        <div class="pyramid__apex-label">Locked</div>
+        <div class="pyramid__apex-name" style="font-size:.78rem;">Sign up to unlock</div>
+      </div>
+      <div style="display:flex;gap:5px;justify-content:center;width:100%;
+                  max-width:80%;margin-top:2px;">
+        <div class="blk blk--empty" id="demo-blk-a1">Number Sense</div>
+        <div class="blk blk--empty" id="demo-blk-a2">Basic Ops</div>
+        <div class="blk blk--empty" id="demo-blk-a3">Integer Ops</div>
+      </div>
+    </div>
+    <div id="demo-host" data-signup-url="{{ url_for('auth.signup_view') }}"></div>
+  </div>
+</section>
+
+{# =========================================================================
+   FOR PARENTS / FOR KIDS — dual audience value props
+   ========================================================================= #}
+<section class="container" style="padding:var(--space-10) var(--space-5);">
+  <div style="text-align:center;margin-bottom:var(--space-6);">
+    <h2 style="font-size:clamp(1.5rem,3vw,2rem);margin-bottom:var(--space-3);">
+      Built for two people. Both of them matter.
+    </h2>
+  </div>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:var(--space-5);">
+
+    <div class="card stack">
+      <div class="row">
+        <div class="avatar avatar--lavender">P</div>
+        <h3 style="margin:0;">For parents</h3>
+      </div>
+      <ul class="audience-list">
+        <li><strong>Diagnostic placement</strong> pinpoints the real gap in 15 minutes.</li>
+        <li><strong>Weekly digest</strong> — what they mastered, what's still shaky, what comes next.</li>
+        <li><strong>No more blank stares</strong> at homework. You'll know exactly where they're stuck.</li>
+        <li><strong>Real human help</strong> — weekly 1:1 with Ahmed on Elite.</li>
+      </ul>
+    </div>
+
+    <div class="card stack">
+      <div class="row">
+        <div class="avatar avatar--coral">K</div>
+        <h3 style="margin:0;">For kids</h3>
+      </div>
+      <ul class="audience-list">
+        <li><strong>Watch your pyramid grow.</strong> Every correct answer lights up a block.</li>
+        <li><strong>Questions in your language</strong> — sports, games, animals, whatever you're into.</li>
+        <li><strong>5 minutes a day.</strong> Fits between dinner and bedtime.</li>
+        <li><strong>When you get stuck,</strong> we show the why — not just the answer.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+{# =========================================================================
+   DIAGNOSTIC CALLOUT — paid-tier value prop
+   ========================================================================= #}
+<section class="container" style="padding-bottom:var(--space-8);">
+  <div class="card card--soft" style="padding:var(--space-8);text-align:center;">
+    <span class="hero__eyebrow">Paid plans</span>
+    <h2 style="margin:var(--space-3) 0;">Skip the boring review.<br>Start where it matters.</h2>
+    <p style="color:var(--text-secondary);max-width:560px;margin:0 auto var(--space-5);">
+      Paid plans start with a 15-question placement quiz. We seed your kid's
+      pyramid with what they already know — so day one of practice is already
+      adaptive, not "let's see."
+    </p>
+    <a href="{{ url_for('landing.pricing') }}" class="btn btn--primary btn--lg">See pricing</a>
+  </div>
+</section>
+
+{# =========================================================================
+   FINAL CTA — 10 FREE questions on signup (the real free tier)
+   ========================================================================= #}
+<section class="container" style="padding-bottom:var(--space-10);">
+  <div class="card" style="padding:var(--space-8);text-align:center;">
+    <h2 style="margin-top:0;">10 free practice questions when you sign up.</h2>
+    <p style="color:var(--text-secondary);max-width:480px;margin:var(--space-3) auto var(--space-5);">
+      Email only — no credit card. Get 10 real adaptive questions to see your
+      kid's pyramid take shape. Upgrade when you're convinced.
+    </p>
+    <div class="row" style="justify-content:center;">
+      <a href="{{ url_for('auth.signup_view') }}" class="btn btn--primary btn--lg">Create free account</a>
+      <a href="{{ url_for('landing.pricing') }}" class="btn btn--ghost btn--lg">See pricing</a>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
+
+{% block extra_scripts %}
+<script src="{{ url_for('static', filename='js/components/landing_demo.js') }}"></script>
+{% endblock %}

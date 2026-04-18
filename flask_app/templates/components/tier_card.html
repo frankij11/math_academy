@@ -1,0 +1,30 @@
+{#
+  Reusable tier card.
+  Call with:
+    {% include 'components/tier_card.html' with context %}
+  Required context:
+    tier       — a Tier object from ahmed_math.tiers
+    features   — list of human-readable feature strings (what this tier includes)
+    featured   — bool, highlight this one
+    cta_label  — button text
+    cta_url    — button target
+    cta_form   — optional: if set, wrap CTA in <form method="post" action="cta_url"> with a tier hidden field
+#}
+<div class="tier-card {% if featured %}tier-card--featured{% endif %}">
+  <div class="tier-card__name">{{ tier.display_name }}</div>
+  <div>
+    <span class="tier-card__price">{{ tier.price_display }}</span>
+  </div>
+  <p style="color: var(--text-secondary); margin:0;">{{ tier.tagline }}</p>
+  <ul class="tier-card__features">
+    {% for f in features %}<li>{{ f }}</li>{% endfor %}
+  </ul>
+  {% if cta_form %}
+    <form method="post" action="{{ cta_url }}">
+      <input type="hidden" name="tier" value="{{ tier.name }}">
+      <button type="submit" class="btn btn--primary btn--block">{{ cta_label }}</button>
+    </form>
+  {% else %}
+    <a href="{{ cta_url }}" class="btn btn--primary btn--block">{{ cta_label }}</a>
+  {% endif %}
+</div>

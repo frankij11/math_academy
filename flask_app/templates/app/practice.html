@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% block title %}Practice · {{ student.display_name }}{% endblock %}
+
+{% block content %}
+<section class="container container-narrow" style="padding: var(--space-6) var(--space-5);">
+  <div class="row row-between" style="margin-bottom: var(--space-5);">
+    <div class="row">
+      <div class="avatar avatar--{{ student.avatar_color }}">{{ student.display_name[:1]|upper }}</div>
+      <div>
+        <h2 style="margin:0;">{{ student.display_name }}</h2>
+        <p style="color:var(--text-muted); margin:0; font-size:0.9rem;">Grade {{ student.grade_level }}</p>
+      </div>
+    </div>
+    <a href="{{ url_for('dashboard.home') }}" class="btn btn--ghost btn--sm">Done for now</a>
+  </div>
+
+  <div id="question-host" class="anim-fade-in-scale">
+    <div class="card skeleton" style="height: 320px;"></div>
+  </div>
+
+  <div id="review-host" style="display:none; margin-top: var(--space-5);" class="anim-slide-up"></div>
+
+  <div class="row" style="justify-content:center; margin-top:var(--space-5);">
+    <button id="next-btn" class="btn btn--primary btn--lg" style="display:none;">Next question →</button>
+  </div>
+</section>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+  window.STUDENT_ID = "{{ student.id }}";
+</script>
+<script src="{{ url_for('static', filename='js/components/question.js') }}"></script>
+{% endblock %}

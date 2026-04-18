@@ -1,0 +1,74 @@
+{% extends 'base.html' %}
+{% block title %}Pricing · {{ APP_NAME }}{% endblock %}
+
+{% block content %}
+{% set uid = session.get('user_id') %}
+{% set checkout_url = url_for('billing.create_checkout') %}
+{% set signup_url = url_for('auth.signup_view') %}
+
+<section class="container" style="padding: var(--space-10) var(--space-5);">
+  <div style="text-align:center; max-width: 720px; margin: 0 auto var(--space-8);">
+    <h1 style="font-size: clamp(1.75rem, 4vw, 2.5rem); margin-bottom:var(--space-3);">Pick the plan that fits.</h1>
+    <p style="color:var(--text-secondary); font-size:1.1rem;">
+      Start free, upgrade anytime. Cancel anytime from your billing portal.
+    </p>
+  </div>
+
+  <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--space-5);">
+
+    {% with
+        tier = TIERS['practice'],
+        features = [
+          'Daily adaptive practice sets',
+          'Full concept-mastery tracking',
+          'Up to 5 student profiles',
+          'Interest-aware question selection',
+        ],
+        featured = false,
+        cta_label = 'Choose Practice' if uid else 'Start Practice',
+        cta_url = checkout_url if uid else signup_url,
+        cta_form = true if uid else false
+    %}
+      {% include 'components/tier_card.html' %}
+    {% endwith %}
+
+    {% with
+        tier = TIERS['homework'],
+        features = [
+          'Everything in Practice',
+          'AI Homework Helper (coming soon)',
+          'Guided hints — never spoilers',
+          'Priority support',
+        ],
+        featured = true,
+        cta_label = 'Choose Homework' if uid else 'Start Homework',
+        cta_url = checkout_url if uid else signup_url,
+        cta_form = true if uid else false
+    %}
+      {% include 'components/tier_card.html' %}
+    {% endwith %}
+
+    {% with
+        tier = TIERS['elite'],
+        features = [
+          'Everything in Homework',
+          'Weekly 1:1 tutor sessions',
+          'Live office hours',
+          'Ahmed himself (while we scale)',
+        ],
+        featured = false,
+        cta_label = 'Choose Elite' if uid else 'Start Elite',
+        cta_url = checkout_url if uid else signup_url,
+        cta_form = true if uid else false
+    %}
+      {% include 'components/tier_card.html' %}
+    {% endwith %}
+
+  </div>
+
+  <p style="text-align:center; color:var(--text-muted); margin-top:var(--space-8); font-size:0.9rem;">
+    Every account starts with 10 free questions — no credit card required.
+    Pick a plan when you're convinced. Cancel anytime from your billing portal.
+  </p>
+</section>
+{% endblock %}

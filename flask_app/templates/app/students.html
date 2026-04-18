@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+{% block title %}Students · {{ APP_NAME }}{% endblock %}
+
+{% block content %}
+<section class="container" style="padding: var(--space-8) var(--space-5);">
+  <div class="row row-between" style="margin-bottom:var(--space-6);">
+    <h1 style="margin:0;">Students</h1>
+    <a href="{{ url_for('students.new_view') }}" class="btn btn--primary">+ Add student</a>
+  </div>
+
+  <div class="grid grid-3 stagger">
+    {% for s in students %}
+      <div class="card">
+        <div class="row" style="margin-bottom: var(--space-4);">
+          <div class="avatar avatar--{{ s.avatar_color }}">{{ s.display_name[:1]|upper }}</div>
+          <div class="grow">
+            <h3 style="margin:0;">{{ s.display_name }}</h3>
+            <p style="color:var(--text-muted); margin:0; font-size:0.9rem;">Grade {{ s.grade_level }}</p>
+          </div>
+        </div>
+        {% if s.interests %}
+          <div class="row" style="gap:var(--space-1); margin-bottom: var(--space-4); flex-wrap:wrap;">
+            {% for i in s.interests %}<span class="chip">{{ i|replace('_', ' ') }}</span>{% endfor %}
+          </div>
+        {% endif %}
+        <div class="row">
+          <a href="{{ url_for('practice.session_view', student_id=s.id) }}" class="btn btn--primary grow">Practice</a>
+          <form method="post" action="{{ url_for('students.delete', student_id=s.id) }}"
+                onsubmit="return confirm('Remove {{ s.display_name }}?');">
+            <button type="submit" class="btn btn--ghost btn--sm">Remove</button>
+          </form>
+        </div>
+      </div>
+    {% else %}
+      <div class="card" style="text-align:center;">
+        <p style="color:var(--text-secondary);">No students yet.</p>
+        <a href="{{ url_for('students.new_view') }}" class="btn btn--primary">Add your first student</a>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}
